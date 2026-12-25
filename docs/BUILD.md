@@ -12,7 +12,7 @@
 1. `tools/` 를 작업 폴더의 `work/` 로 복사합니다. 스크립트는 작업 폴더 루트에서 실행합니다.
 2. `python work/ext.py` 로 원본의 파일을 풉니다.
 3. `python work/build.py` 로 한글판 ROM을 만듭니다.
-4. `xdelta3 -e -0 -S none -s "SD Gundam Sangoku Den - Brave Battle Warriors - Shin Militia Taisen (Japan).nds" "SD Gundam Sangoku Den - Brave Battle Warriors - Shin Militia Taisen (Korean).nds" SD_Gundam_Sangokuden_Shin_Mirisha_Taisen_NDS_KO_v1.0.xdelta`
+4. `xdelta3 -e -0 -S none -s "SD Gundam Sangoku Den - Brave Battle Warriors - Shin Militia Taisen (Japan).nds" "SD Gundam Sangoku Den - Brave Battle Warriors - Shin Militia Taisen (Korean).nds" SD_Gundam_Sangokuden_Shin_Mirisha_Taisen_NDS_KO_v1.1.xdelta`
 
 ## 주요 도구
 - `build.py` 전체 빌드, `mess.py`·`dump2.py` 메시지 파일, `nftr.py` 글꼴, `lint.py` 글자 폭 검사

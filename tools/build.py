@@ -114,6 +114,6 @@ def rom():
     o=r.loadArm9Overlays(); o[1].data=ov1b.build(OUT,glyph); r.files[r.filenames.idOf('data/Font/Font.NFTR')]=open(OUT+'/data/Font/Font.NFTR','rb').read()
     if os.path.exists('work/ov0k.bin'): o[0].data=open('work/ov0k.bin','rb').read(); r.files[o[0].fileID]=o[0].save(compress=True)
     r.files[o[1].fileID]=o[1].save(compress=True); r.arm9OverlayTable=ndspy.code.saveOverlayTable(o)
-    open(DST,'wb').write(r.save()); print('롬 저장',k,os.path.getsize(DST))
+    import pack_rom; open(DST,'wb').write(pack_rom.pack(SRC,r.files,r.arm9OverlayTable)); print('롬 저장',k,os.path.getsize(DST))
 if __name__=='__main__':
     mess(); fonts(); rom()
