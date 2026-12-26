@@ -46,4 +46,5 @@ class NFTR:
         struct.pack_into('<3I',f,16,pg,pw,pm)
         struct.pack_into('<H',f,10,cs.index(default) if default in glyphs else 0)
         o=bytes(f)+b'PLGC'+struct.pack('<I',len(g)+8)+g+b'HDWC'+struct.pack('<I',len(w)+8)+w+b'PAMC'+struct.pack('<I',len(mp)+8)+mp
-        h=bytearray(s.hdr); struct.pack_into('<I',h,8,16+len(o)); return bytes(h)+o
+        h=bytearray(s.hdr); struct.pack_into('<I',h,8,16+len(o)); struct.pack_into('<H',h,14,4)  # 구획 수: 게임이 이 수만큼 돌므로 실제와 같아야 한다(다르면 실기에서 멈춤)
+        return bytes(h)+o

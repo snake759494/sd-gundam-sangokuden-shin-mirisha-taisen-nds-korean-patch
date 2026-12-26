@@ -14,7 +14,7 @@ NDS 일본판 **SDガンダム三国伝 Brave Battle Warriors 真三璃紗大戦
 2. xdeltaUI 같은 도구로 xdelta를 적용합니다. (Patch = xdelta, Source File = 원본 ROM, Output File = 새 파일명)
    - 명령줄:
      ```
-     xdelta3 -d -s "SD Gundam Sangoku Den - Brave Battle Warriors - Shin Militia Taisen (Japan).nds" SD_Gundam_Sangokuden_Shin_Mirisha_Taisen_NDS_KO_v1.1.xdelta "SD Gundam Sangoku Den - Brave Battle Warriors - Shin Militia Taisen (Korean).nds"
+     xdelta3 -d -s "SD Gundam Sangoku Den - Brave Battle Warriors - Shin Militia Taisen (Japan).nds" SD_Gundam_Sangokuden_Shin_Mirisha_Taisen_NDS_KO_v1.2.xdelta "SD Gundam Sangoku Den - Brave Battle Warriors - Shin Militia Taisen (Korean).nds"
      ```
 3. 만들어진 ROM을 melonDS·DeSmuME 등 NDS 에뮬레이터에서 실행합니다.
 
@@ -23,11 +23,11 @@ NDS 일본판 **SDガンダム三国伝 Brave Battle Warriors 真三璃紗大戦
 | 원본 ROM 크기 | 67,108,864 바이트 |
 | 원본 ROM MD5 | `b9dfbf929a11443246797af3e3b0d6c5` |
 | 원본 ROM SHA-1 | `c2d6616dd46d2bc6ea88258045830127f502c4ad` |
-| xdelta 크기 | 2,567,021 바이트 |
-| xdelta SHA-256 | `8f1459404ba9fb9136a3d6117027d51a0b0654666786e29fbddfa09c5ee6d9b5` |
+| xdelta 크기 | 2,567,039 바이트 |
+| xdelta SHA-256 | `77189f7c1c1b7e14638ac9856ef5ea7fcb28a6fa67b15017d8f324f702355485` |
 | 결과 ROM 크기 | 67,108,864 바이트 |
-| 결과 ROM MD5 | `9f97135e7eb7971defdec1bf6ecb56bc` |
-| 결과 ROM SHA-256 | `83beeab19ebffa0990790cd080b478301480aab69f373aff471cd23d4d825715` |
+| 결과 ROM MD5 | `4d0876d9a9050d277df6af97fed3dcfb` |
+| 결과 ROM SHA-256 | `d745a4377c9ee99270f6c1dafe505919874fbde713fd1048b8554fbed3edc121` |
 
 ## 주의
 - 원본에서 만든 **상태저장(세이브 스테이트)** 은 불러오지 마세요. 화면이 깨집니다.

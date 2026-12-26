@@ -1,14 +1,14 @@
 {
-  "version": "v1.1",
+  "version": "v1.2",
   "game": "SD Gundam Sangokuden - Brave Battle Warriors - Shin Mirisha Taisen (Japan) B3GJ",
   "patches": [
     {
-      "xdelta": "SD_Gundam_Sangokuden_Shin_Mirisha_Taisen_NDS_KO_v1.1.xdelta",
+      "xdelta": "SD_Gundam_Sangokuden_Shin_Mirisha_Taisen_NDS_KO_v1.2.xdelta",
       "xdelta_hash": {
-        "size": 2567021,
-        "md5": "2bfecd0060e27f862ca9ba1bba534c13",
-        "sha1": "46928eae04ce99b7ee276273cb9327e6d7b49f56",
-        "sha256": "8f1459404ba9fb9136a3d6117027d51a0b0654666786e29fbddfa09c5ee6d9b5"
+        "size": 2567039,
+        "md5": "e3e21cba864cc995897e415a603e3c51",
+        "sha1": "d9c31687535df51ac179538ced32b3030dad78d6",
+        "sha256": "77189f7c1c1b7e14638ac9856ef5ea7fcb28a6fa67b15017d8f324f702355485"
       },
       "source": {
         "size": 67108864,
@@ -18,9 +18,9 @@
       },
       "result": {
         "size": 67108864,
-        "md5": "9f97135e7eb7971defdec1bf6ecb56bc",
-        "sha1": "beb0f3f7d63324450a9e207448505760a2fe288f",
-        "sha256": "83beeab19ebffa0990790cd080b478301480aab69f373aff471cd23d4d825715"
+        "md5": "4d0876d9a9050d277df6af97fed3dcfb",
+        "sha1": "f01e52dad30418bc89b8109433566091254b48eb",
+        "sha256": "d745a4377c9ee99270f6c1dafe505919874fbde713fd1048b8554fbed3edc121"
       }
     }
   ]
